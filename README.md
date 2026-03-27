@@ -20,4 +20,4 @@ Please let me know if you’d like me to extend any part of the solution or expl
 Best regards,
 Julian
 
-[![App Screenshot](assets/screenshot.png)](https://github.com/julifmontoya/pet-insurance/blob/master/Vue.JPG)
+![App Screenshot](https://raw.githubusercontent.com/julifmontoya/pet-insurance/master/Vue.JPG)
